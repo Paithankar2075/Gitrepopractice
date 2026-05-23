@@ -19,7 +19,12 @@ public class homepage {
 		System.out.println("Welcome to homepage");
 		
 		System.out.println("This is the homepage of the project");
+		
+		System.out.println("This is the homepage of the project2");
 		// TODO Auto-generated method stub
 		
 	}
+	
+	
+	
 }
