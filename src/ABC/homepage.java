@@ -13,4 +13,13 @@ public class homepage {
 		
 	}
 
+	
+	public void main(String string) {
+		
+		System.out.println("Welcome to homepage");
+		
+		System.out.println("This is the homepage of the project");
+		// TODO Auto-generated method stub
+		
+	}
 }
